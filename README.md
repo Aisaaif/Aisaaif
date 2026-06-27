@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Saif! 👋
 
-<!--
-**Aisaaif/Aisaaif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 About Me
+- 🧠 B.E. Graduate in AI & Machine Learning.
+- ⚙️ Passionate about DevOps, CI/CD pipelines, and Cloud Infrastructure (AWS,GCP,AZURE).
+- 🛠️ Currently building automated, scalable cloud architectures.
 
-Here are some ideas to get you started:
+### 🛠️ Tech Stack
+- **Languages:** Python, Bash, SQL
+- **DevOps & Infrastructure:** Docker, Kubernetes, Jenkins, Ansible, Terraform
+- **Cloud:** AWS (EC2, VPC, IAM, S3, Route 53, ALB, RDS)
+- **OS:** Linux (Ubuntu)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📈 LinkedIn
+Connect me here:-(https://www.linkedin.com/in/mohammedsaifali18/?skipRedirect=true)
