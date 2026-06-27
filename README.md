@@ -10,6 +10,7 @@
 - **DevOps & Infrastructure:** Docker, Kubernetes, Jenkins, Ansible, Terraform
 - **Cloud:** AWS (EC2, VPC, IAM, S3, Route 53, ALB, RDS)
 - **OS:** Linux (Ubuntu)
+- **ML:** Machine Learning, Deep Learning, NLP, Computer Vision
 
 ### 📈 LinkedIn
 Connect me here:-(https://www.linkedin.com/in/mohammedsaifali18/?skipRedirect=true)
