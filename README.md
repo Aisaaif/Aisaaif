@@ -30,12 +30,12 @@ My interests include:
 
 ## 🏆 Certifications
 
-- AWS Certified Solutions Architect – Associate
 - Google Associate Cloud Engineer
 - AWS & DevOps Certification
 - IBM Docker Essentials
 - IBM Cloud Essentials
-
+- AWS Certified Solutions Architect – Associate (In Progress)
+  
 ---
 
 ## 🛠️ Tech Stack
