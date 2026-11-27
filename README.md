@@ -1,8 +1,8 @@
 # Hi, I'm Mohammed Saif Ali 👋
 
-### Experienced DevOps & Multi-Cloud Engineer | AWS & GCP Certified
+### Experienced DevOps & Multi-Cloud Engineer | GCP Certified
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00ADEF&width=500&lines=AWS+Certified+Solutions+Architect;Google+Associate+Cloud+Engineer;DevOps+Engineer;Cloud+Automation+Enthusiast;CI%2FCD+%7C+Kubernetes+%7C+Terraform" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00ADEF&width=500&lines=Google+Associate+Cloud+Engineer;DevOps+Engineer;Cloud+Automation+Enthusiast;CI%2FCD+%7C+Kubernetes+%7C+Terraform" alt="Typing SVG" />
 
 ---
 
